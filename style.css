@@ -1,0 +1,71 @@
+body {
+    background-color:rgb(120, 4, 4);
+    background-image: url("https://www.nicepng.com/png/full/194-1944483_team-telugu-titans-logo.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-attachment: fixed;
+    transition-duration: 2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    }
+h1 {
+    width: 100%;
+    height: 70px;
+    margin: 0;
+    text-align: center;
+    position: fixed;
+    background-color: rgb(198, 198, 10);
+    color: white;
+    font-weight: bold;
+    top: 0px;
+    z-index: 1;
+    padding: 28px 0px 0px 0px;
+}
+.container {
+    width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 120px;
+    gap: 20px;
+}
+.player img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.player {
+    width: 200px;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    transition: transform 0.4s ease;
+}
+p {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    font-size: 22px;
+    color: black;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    padding:70px 0px 0px 20px;
+    font-weight: bold;
+}
+.player:hover img {
+    display: none;
+}
+.player:hover p,h3 {
+    opacity:1;
+    transition: all 1.6s ease;
+}
+.player:hover {
+  transform: scale(1.10);
+}
